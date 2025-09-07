@@ -35,12 +35,3 @@ I designed this to be easy to test and explore. Here’s how I’ve been using i
 
 I tried to make sure everything links up (like college IDs matching students), but it’s a prototype, so it might need some tweaks. Feel free to experiment and see what works!
 
-## My Thoughts
-This was my first time building something like this, and I learned a ton about APIs and databases along the way. I hit a few bumps (like those pesky 500 errors!), but figuring them out with some help made it rewarding. The wireframes and screenshots in the folders show my vision for how it could look with a front-end someday.
-
-## Next Steps
-If I had more time, I’d add validation, maybe a UI, and some error handling. But for now, this is my baby, and I’m proud of it! Let me know what you think if you get to play with it.
-
-Happy coding!  
-- Medara Ashok Kumar  
-September 7, 2025
