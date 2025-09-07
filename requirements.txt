@@ -1,0 +1,9 @@
+# requirements.txt - Packages I used to build the Campus Event Manager!
+# Hey, these are the tools that made my project work. Install them with 'pip install -r requirements.txt'!
+
+fastapi==0.110.0    # For building the API - super handy!
+uvicorn==0.29.0     # To run the FastAPI server - keeps it alive!
+sqlalchemy==2.0.29  # For database magic with SQLite - my data backbone!
+pydantic==2.6.4     # For those neat schemas - keeps data in check!
+
+# Note: I tested these versions, but if something’s off, try updating them!
